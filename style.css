@@ -1,0 +1,49 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+
+#para {
+    color: green;
+}
+
+.para {
+    color: aquamarine;
+    background-color: blue;
+}
+
+p {
+    font-size: 30px;
+    color: red !important;
+}
+
+#photo {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+}
+
+.cnt {
+    width: 350px;
+    height: auto;
+    background-color: green;
+    border: 2px solid black;
+    padding: 20px;
+    margin: 20px;
+    text-align: center;
+    margin: auto;
+    padding: 20px;
+}
+
+.li {
+
+    border: 2px solid blue;
+    margin-bottom: 10px;
+    padding: 5px 0 5px 0;
+
+    border-radius: 5px;
+
+}
